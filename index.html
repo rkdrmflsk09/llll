@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지구숨 재단 | Earth Breath Foundation</title>
+    <style>
+        /* ===================== 기본 디자인 ===================== */
+        body {
+            margin: 0;
+            font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+            background-color: #f7f9fa;
+            color: #333;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3 {
+            margin: 0;
+        }
+        section {
+            padding: 100px 8%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ===================== 네비바 ===================== */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(10px);
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+        nav a:hover {
+            color: #2b8a5b;
+        }
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #2b8a5b;
+        }
+
+        /* ===================== 공통 섹션 스타일 ===================== */
+        .title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .text-block {
+            max-width: 700px;
+            font-size: 1.1rem;
+        }
+
+        /* ===================== 메인 히어로 ===================== */
+        #home {
+            background: linear-gradient(to bottom right, #b7e4c7, #d8f3dc);
+            text-align: center;
+        }
+        #home h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #2b8a5b;
+        }
+        #home p {
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+
+        /* ===================== 핵심활동/캠페인 ===================== */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: transform 0.25s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* ===================== 뉴스/스토리 ===================== */
+        .story {
+            margin-bottom: 40px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #ddd;
+        }
+        .story h3 {
+            margin-bottom: 10px;
+        }
+        .story p {
+            color: #555;
+        }
+
+        /* ===================== 후원/문의 ===================== */
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 13px 20px;
+            border: none;
+            background: #2b8a5b;
+            color: white;
+            font-size: 1rem;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            background: #24704a;
+        }
+
+        /* ===================== 푸터 ===================== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #e9f5ee;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===================== 네비바 ===================== -->
+    <nav>
+        <div class="logo">지구숨 재단</div>
+        <div>
+            <a href="#home">홈</a>
+            <a href="#about">소개</a>
+            <a href="#campaign">캠페인</a>
+            <a href="#news">뉴스/스토리</a>
+            <a href="#contact">후원/문의</a>
+        </div>
+    </nav>
+
+    <!-- ===================== HOME ===================== -->
+    <section id="home">
+        <h1>지구에게 휴식을, 미래에게 희망을</h1>
+        <p>지구숨 재단은 지속 가능한 생태환경을 위해 모두가 함께하는 변화를 만듭니다.</p>
+    </section>
+
+    <!-- ===================== 소개 ===================== -->
+    <section id="about">
+        <h2 class="title">재단 소개</h2>
+        <p class="text-block">
+            지구숨 재단(Earth Breath Foundation)은 도시 속 줄어드는 생태계를 회복하고  
+            사람과 자연이 공존할 수 있는 환경을 만들기 위해 활동하는 비영리 단체입니다.  
+            작은 실천 하나가 지구의 숨을 다시 되찾게 합니다.
+        </p>
+    </section>
+
+    <!-- ===================== 핵심활동 & 캠페인 ===================== -->
+    <section id="campaign">
+        <h2 class="title">핵심 활동 & 캠페인</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>🌱 도시 미니 생태숲 만들기</h3>
+                <p>학교·지역 공터에 작은 숲을 조성하여 생태 다양성을 회복하고 도시에도 자연을 숨쉬게 합니다.</p>
+            </div>
+            <div class="card">
+                <h3>🌍 기후 행동 챌린지</h3>
+                <p>고등학생·시민이 참여하는 일상 속 탄소 줄이기 30일 챌린지 캠페인.</p>
+            </div>
+            <div class="card">
+                <h3>🍃 생태 교육 워크숍</h3>
+                <p>미래 세대를 위한 자연 보호 교육 프로그램을 학교·지역사회와 협력해 운영합니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 뉴스 & 스토리 ===================== -->
+    <section id="news">
+        <h2 class="title">뉴스 & 스토리</h2>
+        
+        <div class="story">
+            <h3>📌 우리 학교, 첫 미니 생태숲 조성</h3>
+            <p>학생 40명이 참여해 교정 뒤 빈 공간을 지역 생태숲으로 재탄생시켰습니다.</p>
+        </div>
+
+        <div class="story">
+            <h3>📌 기후 행동 챌린지 참여율 150% 달성</h3>
+            <p>학생들이 자발적으로 SNS 인증과 챌린지 릴레이를 진행하며 지역 사회에 큰 반향을 일으켰습니다.</p>
+        </div>
+
+        <div class="story">
+            <h3>📌 전국 20개 학교와 교육 파트너십 체결</h3>
+            <p>생태 교육의 필요성이 커지며 다양한 학교와 협업 프로그램이 확대되고 있습니다.</p>
+        </div>
+    </section>
+
+    <!-- ===================== 후원/문의 ===================== -->
+    <section id="contact">
+        <h2 class="title">후원 & 문의</h2>
+        <p class="text-block">
+            지구숨 재단의 활동은 여러분의 관심과 참여로 이루어집니다.  
+            후원 또는 협력 문의를 남겨주세요.
+        </p>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="이름" required>
+            <input type="email" id="email" placeholder="이메일" required>
+            <textarea id="message" rows="6" placeholder="문의 내용"></textarea>
+            <button type="submit">보내기</button>
+        </form>
+    </section>
+
+    <!-- ===================== 푸터 ===================== -->
+    <footer>
+        © 2025 지구숨 재단 Earth Breath Foundation
+    </footer>
+
+    <!-- ===================== JavaScript ===================== -->
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            alert("문의가 정상적으로 제출되었습니다. 감사합니다!");
+        });
+    </script>
+
+</body>
+</html>
